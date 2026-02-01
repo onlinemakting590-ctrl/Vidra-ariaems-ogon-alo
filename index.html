@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Serviços de Vidraçaria de alta qualidade. Atendimento rápido, instalação e reparos com o melhor preço da região. Especialistas em vidros temperados e espelhos.">
+    <meta name="keywords" content="vidraçaria perto de mim, instalação de vidros, box de banheiro, espelhos sob medida, fechamento de sacada">
+    <title>Vidraçaria Perto de Mim | Qualidade e Segurança em Vidros</title>
+    
+    <!-- Importação de Fonte Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* Variáveis de Design */
+        :root {
+            --primary: #0056b3;
+            --secondary: #004494;
+            --accent: #e7f1ff;
+            --white: #ffffff;
+            --gray-light: #f4f7fa;
+            --text-main: #2d3436;
+            --text-muted: #636e72;
+            --shadow: 0 10px 30px rgba(0, 86, 179, 0.1);
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Configurações Globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            line-height: 1.8;
+            color: var(--text-main);
+            background-color: var(--white);
+            font-size: 18px;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1, h2, h3 {
+            color: var(--primary);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        /* Menu de Navegação */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #eee;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: var(--text-main);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* Seção Hero */
+        .hero {
+            background: linear-gradient(135deg, rgba(0, 86, 179, 0.9), rgba(0, 32, 70, 0.9)), 
+                        url('https://images.unsplash.com/photo-1517329711918-a7bc2ec47aa4?q=80&w=2070') center/cover;
+            color: var(--white);
+            padding: 120px 0;
+            text-align: center;
+            border-radius: 0 0 50px 50px;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 3rem;
+            margin-bottom: 25px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background-color: var(--white);
+            color: var(--primary);
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: var(--transition);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        /* Benefícios Rápidos */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: -60px;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid #f0f0f0;
+        }
+
+        .icon-box {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        /* Seção Sobre */
+        .about-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        /* SERVIÇOS EM BLOCOS EXPANSÍVEIS */
+        .services-section {
+            background-color: var(--gray-light);
+        }
+
+        .services-container {
+            max-width: 850px;
+            margin: 40px auto 0;
+        }
+
+        .service-block {
+            background: var(--white);
+            margin-bottom: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            overflow: hidden;
+            transition: var(--transition);
+            border: 1px solid #eee;
+        }
+
+        .service-check {
+            display: none;
+        }
+
+        .service-header {
+            padding: 20px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .service-header h3 {
+            font-size: 1.2rem;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .service-header .arrow {
+            font-size: 1rem;
+            transition: var(--transition);
+            color: var(--primary);
+        }
+
+        .service-content {
+            max-height: 0;
+            padding: 0 25px;
+            opacity: 0;
+            transition: var(--transition);
+            background-color: #fafbfc;
+        }
+
+        .service-description {
+            padding: 20px 0;
+            border-top: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* Estilo das Imagens de Serviço */
+        .service-description img {
+            width: 100%;
+            max-width: 500px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 0 auto;
+            display: block;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        /* Lógica de Expansão CSS */
+        .service-check:checked ~ .service-content {
+            max-height: 1000px;
+            opacity: 1;
+            padding-bottom: 25px;
+        }
+
+        .service-check:checked ~ .service-header .arrow {
+            transform: rotate(180deg);
+        }
+
+        .service-check:checked ~ .service-header {
+            background-color: var(--accent);
+        }
+
+        /* Depoimentos */
+        .testimonials {
+            text-align: center;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .testimonial-item {
+            background: var(--gray-light);
+            padding: 25px;
+            border-radius: 15px;
+            font-style: italic;
+            border-left: 5px solid var(--primary);
+        }
+
+        /* CTA - Chamada para Ação */
+        .cta-section {
+            background: var(--primary);
+            color: var(--white);
+            text-align: center;
+            border-radius: 40px;
+            margin: 0 5% 80px;
+            padding: 60px 30px;
+        }
+
+        .btn-outline {
+            display: inline-block;
+            border: 2px solid var(--white);
+            color: var(--white);
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            margin-top: 25px;
+            transition: var(--transition);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary);
+        }
+
+        /* Rodapé */
+        footer {
+            background: #fff;
+            padding: 60px 0 30px;
+            border-top: 1px solid #eee;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 50px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .about-wrapper { grid-template-columns: 1fr; }
+            .nav-links { display: none; } /* Oculto em mobile para simplificar */
+            .footer-content { grid-template-columns: 1fr; }
+            .service-description img { height: 200px; }
+            .features-grid { margin-top: 20px; }
+            .hero { border-radius: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">VIDRO<span>PRO</span></a>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <div id="inicio" class="hero">
+        <div class="container">
+            <h1>Excelência em Vidros e Soluções Sob Medida</h1>
+            <p>Elegância, transparência e segurança para o seu imóvel. Atendimento rápido e garantido em toda a região.</p>
+            <a href="#contato" class="btn-primary">Solicitar Orçamento Agora</a>
+        </div>
+    </div>
+
+    <!-- Destaques -->
+    <div class="container">
+        <div class="features-grid">
+            <div class="feature-card">
+                <span class="icon-box">🏆</span>
+                <h3>Qualidade Premium</h3>
+                <p>Vidros temperados certificados e ferragens de alto padrão.</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon-box">⏱️</span>
+                <h3>Entrega Agilizada</h3>
+                <p>Instalação precisa respeitando os prazos acordados.</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon-box">🛡️</span>
+                <h3>Garantia Real</h3>
+                <p>Suporte pós-venda dedicado e garantia em todos os serviços.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sobre Nós -->
+    <section id="sobre">
+        <div class="container">
+            <div class="about-wrapper">
+                <img src="https://images.unsplash.com/photo-1590487988256-9ed24133863e?q=80&w=1928" alt="Técnico trabalhando com vidro" class="about-image">
+                <div>
+                    <h2>Tradição e Modernidade</h2>
+                    <p>Com anos de experiência no mercado, transformamos ambientes com soluções inteligentes em vidro. Nossa equipe é especialista em unir design contemporâneo com a segurança que seu lar exige.</p>
+                    <p>Trabalhamos com fornecedores líderes para assegurar que cada projeto, do box simples à sacada complexa, seja executado com perfeição técnica e acabamento impecável.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos" class="services-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h2>Nossos Serviços Especializados</h2>
+                <p>Clique abaixo para ver detalhes e fotos de nossas soluções.</p>
+            </div>
+            
+            <div class="services-container">
+                
+                <!-- Box para Banheiro -->
+                <div class="service-block">
+                    <input type="checkbox" id="service1" class="service-check">
+                    <label for="service1" class="service-header">
+                        <h3><span>🚿</span> Box para Banheiro</h3>
+                        <span class="arrow">▼</span>
+                    </label>
+                    <div class="service-content">
+                        <div class="service-description">
+                            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=800" alt="Box de Banheiro Luxo">
+                            <p>Instalação de boxes em vidro temperado 8mm com kits de alta resistência. Modelos variados: correr, abrir, de canto e articulados para otimização de espaço.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Espelhos Decorativos -->
+                <div class="service-block">
+                    <input type="checkbox" id="service2" class="service-check">
+                    <label for="service2" class="service-header">
+                        <h3><span>🪞</span> Espelhos Decorativos</h3>
+                        <span class="arrow">▼</span>
+                    </label>
+                    <div class="service-content">
+                        <div class="service-description">
+                            <img src="https://images.unsplash.com/photo-1622383563227-04401ab4e5ea?q=80&w=800" alt="Espelho decorativo">
+                            <p>Espelhos sob medida com acabamentos premium (bisotado ou lapidado). Tecnologia anti-manchas que garante maior durabilidade e brilho por muito mais tempo.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Envidraçamento de Sacadas -->
+                <div class="service-block">
+                    <input type="checkbox" id="service3" class="service-check">
+                    <label for="service3" class="service-header">
+                        <h3><span>🏙️</span> Envidraçamento de Sacadas</h3>
+                        <span class="arrow">▼</span>
+                    </label>
+                    <div class="service-content">
+                        <div class="service-description">
+                            <img src="https://images.unsplash.com/photo-1613545325278-f24b0cae1224?q=80&w=800" alt="Envidraçamento de Sacada">
+                            <p>Sistema retrátil de última geração. Oferece proteção contra chuvas e ventos, redução de ruídos externos e integração total de ambientes com elegância.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portas e Janelas -->
+                <div class="service-block">
+                    <input type="checkbox" id="service4" class="service-check">
+                    <label for="service4" class="service-header">
+                        <h3><span>🪟</span> Portas e Janelas</h3>
+                        <span class="arrow">▼</span>
+                    </label>
+                    <div class="service-content">
+                        <div class="service-description">
+                            <img src="https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?q=80&w=800" alt="Porta de Vidro Moderna">
+                            <p>Esquadrias em alumínio e vidro temperado para fachadas ou divisórias. Portas pivotantes ou de correr que maximizam a iluminação natural com total segurança.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>O que nossos clientes dizem</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-item">
+                    <p>"Atendimento excelente e o box ficou maravilhoso. Equipe muito limpa!"</p>
+                    <br><strong>- Maria Silva</strong>
+                </div>
+                <div class="testimonial-item">
+                    <p>"Preço justo e entrega no prazo. A sacada ficou perfeita."</p>
+                    <br><strong>- João Pereira</strong>
+                </div>
+                <div class="testimonial-item">
+                    <p>"Fiz os espelhos da minha loja e recomendo muito o trabalho."</p>
+                    <br><strong>- Carlos Lima</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chamada para Ação Final -->
+    <div id="contato" class="cta-section">
+        <div class="container">
+            <h2>Inicie seu projeto hoje mesmo</h2>
+            <p>Clique abaixo e fale com um especialista pelo WhatsApp.</p>
+            <!-- Substitua o link abaixo pelo seu número real -->
+            <a href="https://wa.me/5500000000000" class="btn-outline">Chamar no WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3 style="margin-bottom: 15px;">VidroPro Local</h3>
+                    <p>Sua vidraçaria de confiança para soluções residenciais e comerciais de alta qualidade.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 15px;">Links Úteis</h4>
+                    <p><a href="#inicio" style="text-decoration:none; color:var(--text-muted);">Início</a></p>
+                    <p><a href="#servicos" style="text-decoration:none; color:var(--text-muted);">Serviços</a></p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 15px;">Contato</h4>
+                    <p>Centro - Sua Cidade/UF</p>
+                    <p>contato@vidroprolocal.com.br</p>
+                </div>
+            </div>
+            <div style="text-align: center; border-top: 1px solid #eee; margin-top: 30px; padding-top: 20px; font-size: 0.8rem; color: #999;">
+                &copy; 2026 VidroPro Local. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
